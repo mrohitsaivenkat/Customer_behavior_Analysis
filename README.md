@@ -23,9 +23,7 @@ The dataset is analyzed to understand:
 * Trends and patterns
 * Outliers and inconsistencies
 
-> **Dataset:** `dataset.csv`
-> *(Replace this with your actual dataset name.)*
-
+> **Dataset:** `customer_shopping_behavior.csv`
 ---
 
 ## 🛠️ Tools & Technologies
