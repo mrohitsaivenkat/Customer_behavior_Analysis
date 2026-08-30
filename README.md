@@ -141,7 +141,8 @@ The Power BI dashboard provides an interactive view of the major findings from t
 * Interactive filters
 * Data-driven insights
 
-> Add your Power BI dashboard screenshot here.
+><img width="1357" height="743" alt="Screenshot 2026-08-30 122432" src="https://github.com/user-attachments/assets/77319d8f-0a2f-4144-8d71-7c2196038932" />
+
 
 ```text
 ![Power BI Dashboard](images/dashboard.png)
