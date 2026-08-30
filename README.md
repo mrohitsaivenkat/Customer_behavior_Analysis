@@ -263,8 +263,8 @@ Update the data source if required and refresh the dashboard.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**M Rohit sai venkat**
 
 Data Analytics | Python | SQL | Power BI
 
-📌 *Replace this section with your name and relevant LinkedIn/GitHub profile links.*
+https://www.linkedin.com/in/mulaparthi-rohit-sai-venkat-2a626b300?utm_source=share_via&utm_content=profile&utm_medium=member_android
