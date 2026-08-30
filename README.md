@@ -141,7 +141,7 @@ The Power BI dashboard provides an interactive view of the major findings from t
 * Interactive filters
 * Data-driven insights
 
-><img width="1357" height="743" alt="Screenshot 2026-08-30 122432" src="https://github.com/user-attachments/assets/77319d8f-0a2f-4144-8d71-7c2196038932" />
+><img width="1345" height="727" alt="Screenshot 2026-08-30 122915" src="https://github.com/user-attachments/assets/e810c0e3-ec79-4f28-a772-09ef9cd1ba9a" />
 
 
 ```text
